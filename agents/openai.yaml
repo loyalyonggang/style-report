@@ -1,0 +1,7 @@
+interface:
+  display_name: "个人形象分析图鉴"
+  short_description: "上传一张人像，生成面部美学、发型试换、妆容对比和穿搭四张中文图鉴"
+  default_prompt: "请用 $style-report 根据我上传的人像直接生成四张个人形象分析图。"
+
+policy:
+  allow_implicit_invocation: true
